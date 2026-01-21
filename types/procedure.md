@@ -2,15 +2,10 @@
 typeId: procedure
 fields:
   fieldDefs:
-    title:
+    name:
       required: true
-    version:
+    goal:
       required: false
-    estimatedMinutes:
-      required: false
-    uses:
-      required: false
-    steps:
+    checklist:
       required: false
 ---
-A **procedure** is a repeatable SOP / recipe method.

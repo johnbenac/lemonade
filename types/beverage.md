@@ -4,25 +4,20 @@ fields:
   fieldDefs:
     name:
       required: true
-    priceUsd:
-      required: true
-    servingOz:
+    description:
       required: false
-    profile:
+    priceCents:
       required: false
-    ingredients:
-      required: false
-    optionalAddIns:
+    servesOz:
       required: false
     base:
       required: false
-    flags:
+    recipe:
       required: false
-    references:
+    notes:
       required: false
   composition:
     ingredient:
-      typeId: ingredient
+      typeId: "ingredient"
       required: true
 ---
-A **beverage** is a menu item. Core enforces that every beverage links to at least one `[[ingredient:...]]`.

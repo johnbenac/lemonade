@@ -6,17 +6,14 @@ fields:
       required: true
     kind:
       required: false
+    description:
+      required: false
     unit:
-      required: false
-    defaultCostUsd:
-      required: false
-    supplier:
-      required: false
-    notes:
       required: false
     storage:
       required: false
-    typicalUses:
+    defaultSupplier:
+      required: false
+    allergens:
       required: false
 ---
-An **ingredient** is a purchasable or stockable item used to make beverages.

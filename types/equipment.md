@@ -4,9 +4,8 @@ fields:
   fieldDefs:
     name:
       required: true
-    quantity:
+    description:
       required: false
-    notes:
+    cleaning:
       required: false
 ---
-**Equipment** is any tool used to prep, batch, or serve beverages.

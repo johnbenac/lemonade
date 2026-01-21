@@ -2,19 +2,14 @@
 typeId: batch
 fields:
   fieldDefs:
-    date:
+    name:
       required: true
-    servings:
+    producedOn:
+      required: false
+    yields:
+      required: false
+    madeFor:
       required: false
     notes:
       required: false
-    beverage:
-      required: false
-    ingredients:
-      required: false
-  composition:
-    beverage:
-      typeId: beverage
-      required: true
 ---
-A **batch** is a production run (pitcher, dispenser, etc.). Core enforces it links to a `[[beverage:...]]`.
