@@ -9,7 +9,7 @@ fields:
     - "Combine equal parts hot water and [[ingredient:cane_sugar]]."
     - "Stir until fully dissolved."
     - "Cool, then store refrigerated in a labeled container."
-    - "Use within 5\u20137 days (or per your food-safety rules)."
+    - "Use within 5–7 days (or per your food-safety rules)."
 ---
 Create a 1:1 sugar syrup for easy mixing.
 

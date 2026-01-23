@@ -10,4 +10,4 @@ This is the beverages root. Anything with `parent: menu:beverages` will export u
 
 Important:
 - `parent` controls *where it lives* in the exported tree (DAG; one parent max).
-- Wiki-links like [[ingredient:eureka-lemon]] control *what it uses / references*.
+- Wiki-links like [[ingredient:eureka_lemon]] control *what it uses / references*.

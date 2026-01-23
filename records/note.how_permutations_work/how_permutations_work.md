@@ -5,7 +5,7 @@ parent: menu:beverages
 fields:
   title: "How drink permutations are modeled"
 ---
-We keep *one* canonical record for each ingredient (e.g. [[ingredient:eureka_lemon]], [[ingredient:honey_syrup]]).
+We keep *one* canonical record for each ingredient (e.g. [[ingredient:eureka_lemon]], [[ingredient:simple_syrup]]).
 
 Each beverage record lists its ingredients using wiki-links.
 That gives you a big “recipe graph” (many-to-many) **without** giving any record more than one `parent`.

@@ -4,7 +4,7 @@ recordId: lemonades
 parent: menu:beverages
 fields:
   name: "Lemonades"
-  description: "Still lemonades; lemon variety + sweetener create many permutations."
+  description: "Still lemonades; lemon + sweetener create permutations."
   audience: "customers"
 ---
 Menu section under [[menu:beverages]]: Lemonades.

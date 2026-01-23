@@ -4,7 +4,7 @@ recordId: classic_lemonade
 parent: menu:lemonades
 fields:
   name: "Classic Lemonade"
-  description: "Bright, classic lemonade with cane sugar."
+  description: "Bright, classic lemonade with simple syrup."
   servesOz: 16
   priceCents: 400
   recipe:
@@ -18,6 +18,4 @@ fields:
 A clean baseline lemonade.
 
 Variant examples:
-- [[beverage:meyer_lemonade]]
-- [[beverage:honey_lemonade]]
-- [[beverage:light_lemonade]]
+- [[beverage:sparkling_lemonade]]

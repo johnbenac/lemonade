@@ -5,7 +5,7 @@ parent: ingredient:sugars
 fields:
   name: "Cane sugar"
   kind: "leaf"
-  description: "Classic sweetener."
+  description: "Classic sweetener (used to make syrup)."
   unit: "g"
   storage: "dry, sealed"
   defaultSupplier: "[[supplier:city_wholesale]]"
