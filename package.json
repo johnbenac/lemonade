@@ -1,0 +1,17 @@
+{
+  "name": "lemonade-stand-dataset-mini",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Graphdown dataset repo validated by @graphmd/dataset in CI.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "validate:dataset": "node tools/validate-dataset.cjs",
+    "test": "npm run validate:dataset"
+  },
+  "devDependencies": {
+    "@graphmd/dataset": "0.13.0"
+  }
+}

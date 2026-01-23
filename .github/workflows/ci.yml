@@ -1,0 +1,46 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: ["main"]
+
+jobs:
+  validate-dataset:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: FAIL-FAST PREFLIGHT — @graphmd/dataset MUST be published
+        run: |
+          set -euo pipefail
+          PKG='@graphmd/dataset@0.13.0'
+          REG='https://registry.npmjs.org'
+          echo "=== Preflight: checking $PKG exists on $REG ==="
+          if npm view "$PKG" version --registry="$REG" >/dev/null 2>&1; then
+            echo "OK: $PKG is published."
+          else
+            echo ""
+            echo "███████╗ █████╗ ███████╗██╗     "
+            echo "██╔════╝██╔══██╗██╔════╝██║     "
+            echo "█████╗  ███████║███████╗██║     "
+            echo "██╔══╝  ██╔══██║╚════██║██║     "
+            echo "██║     ██║  ██║███████║███████╗"
+            echo "╚═╝     ╚═╝  ╚═╝╚══════╝╚══════╝"
+            echo ""
+            echo "FATAL: $PKG is NOT published."
+            echo "This repo has ZERO fallback paths by design."
+            echo "Publish @graphmd/dataset to npm, then re-run CI."
+            exit 1
+          fi
+
+      - name: Install validator (deterministic)
+        run: npm ci
+
+      - name: Validate dataset with GraphMD
+        run: npm run validate:dataset
