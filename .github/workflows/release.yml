@@ -23,7 +23,7 @@ jobs:
       - name: FAIL-FAST PREFLIGHT — @graphmd/dataset MUST be published
         run: |
           set -euo pipefail
-          PKG='@graphmd/dataset@0.13.0'
+          PKG='@graphmd/dataset@0.13.1'
           REG='https://registry.npmjs.org'
           echo "=== Preflight: checking $PKG exists on $REG ==="
           npm view "$PKG" version --registry="$REG" >/dev/null 2>&1 || {

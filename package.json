@@ -12,6 +12,6 @@
     "test": "npm run validate:dataset"
   },
   "devDependencies": {
-    "@graphmd/dataset": "0.13.0"
+    "@graphmd/dataset": "0.13.1"
   }
 }
